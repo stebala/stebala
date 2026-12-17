@@ -1,6 +1,6 @@
 # Stefano Davide Balaceanu
 
-SOC Analyst student at **ITS ICT Piemonte** in Turin, Italy. Focused in defensive security, networking fundamentals, threat hunting and log analysis.
+SOC Analyst student at **ITS ICT Piemonte** in Turin, Italy. Focused on defensive security, networking fundamentals, threat hunting and log analysis.
 
 ---
 
