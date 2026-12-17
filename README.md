@@ -1,16 +1,23 @@
-## Hi there 👋
+# Stefano Davide Balaceanu
 
-<!--
-**stebala/stebala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SOC Analyst student at **ITS ICT Piemonte** in Turin, Italy. Interested in defensive security, networking and log analysis.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+**[PyLog Sentinel](https://github.com/stebala/pylog-sentinel)** is a Python command-line tool for analyzing authentication logs. It counts successful and failed logins, calculates the overall failure rate and flags source IPs with five or more failed attempts.
+
+---
+
+## Labs & coursework
+
+- **Networking** · Cisco’s *Introduction to Networks* course, with hands-on labs in Cisco Packet Tracer.
+- **Systems** · Operating system fundamentals using Kali Linux and Windows virtual machines.
+- **Defensive security** · Log analysis labs focused on reconstructing events and spotting suspicious activity.
+
+---
+
+## Languages
+
+Italian and Romanian (native) · English (B2, Cambridge English)
